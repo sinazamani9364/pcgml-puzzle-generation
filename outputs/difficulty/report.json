@@ -1,0 +1,176 @@
+{
+  "n_groups": {
+    "train": 1470,
+    "validation": 318,
+    "test": 327
+  },
+  "found_rate": {
+    "train": 0.6768707482993197,
+    "validation": 0.6540880503144654,
+    "test": 0.6085626911314985
+  },
+  "feature_sets": {
+    "embedding_proxy": {
+      "features": [
+        "emb_intra"
+      ],
+      "C": 0.01,
+      "val_auc": 0.5250437062937063,
+      "test_auc": 0.5098932160804021,
+      "test_auc_ci95": [
+        0.432594686193318,
+        0.5807970455248651
+      ],
+      "test_brier": 0.24348784857996608
+    },
+    "embedding_all": {
+      "features": [
+        "emb_intra",
+        "emb_margin",
+        "emb_conn",
+        "emb_solver_found"
+      ],
+      "C": 3.0,
+      "val_auc": 0.6096153846153847,
+      "test_auc": 0.5566504396984924,
+      "test_auc_ci95": [
+        0.49344212192523795,
+        0.6178305883503752
+      ],
+      "test_brier": 0.24176280634836642
+    },
+    "no_verifier": {
+      "features": [
+        "emb_intra",
+        "emb_margin",
+        "emb_conn",
+        "emb_solver_found",
+        "zipf_min",
+        "zipf_mean",
+        "multiword",
+        "type_fill_blank",
+        "type_wordplay"
+      ],
+      "C": 3.0,
+      "val_auc": 0.6017482517482518,
+      "test_auc": 0.5646199748743719,
+      "test_auc_ci95": [
+        0.5000709734316647,
+        0.6303168908892147
+      ],
+      "test_brier": 0.24151128686163092
+    },
+    "all": {
+      "features": [
+        "emb_intra",
+        "emb_margin",
+        "emb_conn",
+        "emb_solver_found",
+        "zipf_min",
+        "zipf_mean",
+        "multiword",
+        "support_mean",
+        "support_min",
+        "herrings_in",
+        "herrings_in_votes",
+        "herrings_out",
+        "herrings_out_votes",
+        "false_groups",
+        "adversarial_ran",
+        "type_fill_blank",
+        "type_wordplay",
+        "solve_qwen3b",
+        "solve_llama8b",
+        "solve_qwen32",
+        "solve_mean",
+        "solve_turn",
+        "solve_wrong"
+      ],
+      "C": 0.1,
+      "val_auc": 0.6308129370629371,
+      "test_auc": 0.5838175251256281,
+      "test_auc_ci95": [
+        0.5200577768634694,
+        0.643511239182437
+      ],
+      "test_brier": 0.2407434392688762
+    },
+    "solver_only": {
+      "features": [
+        "solve_qwen3b",
+        "solve_llama8b",
+        "solve_qwen32",
+        "solve_mean",
+        "solve_turn",
+        "solve_wrong"
+      ],
+      "C": 3.0,
+      "val_auc": 0.5947770979020979,
+      "test_auc": 0.5753768844221107,
+      "test_auc_ci95": [
+        0.5163695238735968,
+        0.6338134425961459
+      ],
+      "test_brier": 0.23808534944989718
+    }
+  },
+  "boosted_trees": {
+    "val_auc": 0.5751748251748252,
+    "test_auc": 0.5314070351758794,
+    "chosen": false
+  },
+  "test_brier_base_rate": 0.24288013276832915,
+  "tier_cuts": [
+    0.7471864398034963,
+    0.6826943905472711,
+    0.6101222030001813
+  ],
+  "coefficients": {
+    "emb_conn": 0.2566384773157874,
+    "herrings_in": -0.24156727346910903,
+    "emb_margin": 0.19229960009535316,
+    "support_min": 0.17187876253568835,
+    "herrings_out_votes": -0.13565023812645433,
+    "zipf_min": -0.12175860669305962,
+    "solve_wrong": -0.12145305154375466,
+    "solve_llama8b": 0.10313491878920289,
+    "adversarial_ran": -0.096961212067286,
+    "type_wordplay": 0.08808465108592828,
+    "emb_intra": -0.0807003554406568,
+    "solve_qwen3b": -0.0725368746108501,
+    "zipf_mean": 0.06652894735435816,
+    "herrings_in_votes": -0.05902152140841646,
+    "solve_mean": 0.055525441341596635,
+    "solve_turn": 0.03253491396010714,
+    "support_mean": -0.03212793405020079,
+    "false_groups": 0.029677338572311782,
+    "emb_solver_found": 0.023298306201667784,
+    "multiword": 0.0185024825162657,
+    "herrings_out": -0.006592134967788739,
+    "solve_qwen32": 0.004401022205379674,
+    "type_fill_blank": 0.0015172887507849423
+  },
+  "test_tier_vs_human_level_spearman": {
+    "rho": 0.20188490624246155,
+    "p": 0.000238184592397345,
+    "n": 327
+  },
+  "test_found_rate_by_tier": {
+    "T1": {
+      "n": 89,
+      "human_found_rate": 0.7078651685393258
+    },
+    "T2": {
+      "n": 62,
+      "human_found_rate": 0.6451612903225806
+    },
+    "T3": {
+      "n": 87,
+      "human_found_rate": 0.5747126436781609
+    },
+    "T4": {
+      "n": 89,
+      "human_found_rate": 0.5168539325842697
+    }
+  }
+}

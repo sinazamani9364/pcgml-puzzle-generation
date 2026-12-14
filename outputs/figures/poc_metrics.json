@@ -1,0 +1,208 @@
+{
+  "requests": 200,
+  "tier_cuts": [
+    0.7471864398034963,
+    0.6826943905472711,
+    0.6101222030001813
+  ],
+  "systems": {
+    "gen": {
+      "label": "Fine-tuned (stage 1)",
+      "candidates_after_cheap_checks": 98,
+      "cheap_check_rejects": {
+        "duplicate word": 62,
+        "near-copy of an OCW group": 24,
+        "contains another word": 8,
+        "unparseable": 8
+      },
+      "verifier": {
+        "intended_fails": 26,
+        "ambiguous": 7,
+        "ok": 65
+      },
+      "valid_per_100_requests": 32.5,
+      "groups_scored": 260,
+      "spearman_requested_tier_vs_difficulty": {
+        "rho": 0.13747948365189389,
+        "p": 0.026647395775282263
+      },
+      "exact_tier_match": 0.2923076923076923,
+      "mean_abs_tier_error": 1.226923076923077,
+      "within_puzzle_order_agreement": 0.5864406779661017,
+      "measured_tier_share": {
+        "T1": 0.6961538461538461,
+        "T2": 0.15384615384615385,
+        "T3": 0.09230769230769231,
+        "T4": 0.057692307692307696
+      },
+      "misdirection_exact_match": 0.4307692307692308,
+      "misdirection_requested_to_measured": {
+        "none": {
+          "none": 14,
+          "low": 3,
+          "high": 3
+        },
+        "low": {
+          "none": 10,
+          "low": 10,
+          "high": 3
+        },
+        "high": {
+          "none": 9,
+          "low": 9,
+          "high": 4
+        }
+      },
+      "ladder": {
+        "groups": 260,
+        "spearman_requested_vs_measured": {
+          "rho": 0.0326488061529826,
+          "p": 0.6002442434388515
+        },
+        "exact_tier_match": 0.3076923076923077,
+        "mean_abs_tier_error": 1.1692307692307693,
+        "measured_tier_share": {
+          "T1": 0.28076923076923077,
+          "T2": 0.3346153846153846,
+          "T3": 0.1423076923076923,
+          "T4": 0.2423076923076923
+        },
+        "mean_measured_by_requested": {
+          "T1": 2.267605633802817,
+          "T2": 2.390625,
+          "T3": 2.323943661971831,
+          "T4": 2.425925925925926
+        },
+        "requested_to_measured": {
+          "T1": {
+            "T1": 22,
+            "T2": 24,
+            "T3": 9,
+            "T4": 16
+          },
+          "T2": {
+            "T1": 15,
+            "T2": 25,
+            "T3": 8,
+            "T4": 16
+          },
+          "T3": {
+            "T1": 18,
+            "T2": 25,
+            "T3": 15,
+            "T4": 13
+          },
+          "T4": {
+            "T1": 18,
+            "T2": 13,
+            "T3": 5,
+            "T4": 18
+          }
+        }
+      }
+    },
+    "qwen8b": {
+      "label": "Base Qwen3-8B, one-step prompt (B2)",
+      "candidates_after_cheap_checks": 185,
+      "cheap_check_rejects": {
+        "duplicate word": 11,
+        "near-copy of an OCW group": 2,
+        "contains another word": 1,
+        "empty or overlong word": 1
+      },
+      "verifier": {
+        "ambiguous": 3,
+        "ok": 164,
+        "intended_fails": 14,
+        "ambiguous_hidden": 3,
+        "incomplete": 1
+      },
+      "valid_per_100_requests": 82.0,
+      "groups_scored": 656,
+      "spearman_requested_tier_vs_difficulty": {
+        "rho": 0.16617136234272809,
+        "p": 1.888157731003433e-05
+      },
+      "exact_tier_match": 0.2820121951219512,
+      "mean_abs_tier_error": 1.4146341463414633,
+      "within_puzzle_order_agreement": 0.5790172642762285,
+      "measured_tier_share": {
+        "T1": 0.9679878048780488,
+        "T2": 0.019817073170731708,
+        "T3": 0.009146341463414634,
+        "T4": 0.003048780487804878
+      },
+      "misdirection_exact_match": 0.3231707317073171,
+      "misdirection_requested_to_measured": {
+        "none": {
+          "none": 38,
+          "low": 2,
+          "high": 7
+        },
+        "low": {
+          "none": 44,
+          "low": 6,
+          "high": 6
+        },
+        "high": {
+          "none": 43,
+          "low": 9,
+          "high": 9
+        }
+      },
+      "ladder": {
+        "groups": 656,
+        "spearman_requested_vs_measured": {
+          "rho": 0.07911268711042611,
+          "p": 0.042807362827528214
+        },
+        "exact_tier_match": 0.2804878048780488,
+        "mean_abs_tier_error": 1.1951219512195121,
+        "measured_tier_share": {
+          "T1": 0.5182926829268293,
+          "T2": 0.4176829268292683,
+          "T3": 0.038109756097560975,
+          "T4": 0.025914634146341462
+        },
+        "mean_measured_by_requested": {
+          "T1": 1.4576271186440677,
+          "T2": 1.623456790123457,
+          "T3": 1.5864197530864197,
+          "T4": 1.632258064516129
+        },
+        "requested_to_measured": {
+          "T1": {
+            "T1": 104,
+            "T2": 67,
+            "T3": 4,
+            "T4": 2
+          },
+          "T2": {
+            "T1": 80,
+            "T2": 69,
+            "T3": 7,
+            "T4": 6
+          },
+          "T3": {
+            "T1": 81,
+            "T2": 71,
+            "T3": 6,
+            "T4": 4
+          },
+          "T4": {
+            "T1": 75,
+            "T2": 67,
+            "T3": 8,
+            "T4": 5
+          }
+        }
+      }
+    }
+  },
+  "ocw_ladder_share": {
+    "T1": 0.056818181818181816,
+    "T2": 0.13839285714285715,
+    "T3": 0.12337662337662338,
+    "T4": 0.6814123376623377
+  }
+}

@@ -1,0 +1,83 @@
+# Model servers. Each entry is one `vllm serve` process; slurm/lib.sh launches
+# them and src/conngen/llm/client.py addresses them by the table name.
+#
+# One H200 (141 GB) holds the three ~24-32B judges together when each is
+# loaded with online FP8 quantization and gpu_mem = 0.30 (~42 GB each:
+# ~24-33 GB weights + KV cache). The 70B teacher needs the whole GPU.
+
+[models.qwen32]
+path = "Qwen/Qwen2.5-32B-Instruct"
+port = 8101
+quantization = "fp8"
+gpu_mem = 0.30
+max_model_len = 4096
+
+[models.gemma27]
+path = "google/gemma-3-27b-it"
+port = 8102
+quantization = "fp8"
+gpu_mem = 0.30
+max_model_len = 4096
+
+[models.mistral24]
+# Text-only 2501, not 3.2-2506: vLLM serves 3.2 as Pixtral (vision), which fails to
+# import against the cluster wheelhouse's transformers (job 175652).
+path = "mistralai/Mistral-Small-24B-Instruct-2501"
+port = 8103
+quantization = "fp8"
+gpu_mem = 0.30
+max_model_len = 4096
+
+# Solver ladder (proposal: weak ~1-3B, typical ~7-8B, strong ~14-32B). Rung 3 is qwen32 above.
+# All three share one H200 with room to spare (slurm/solve.sh).
+[models.qwen3b]
+path = "Qwen/Qwen2.5-3B-Instruct"
+port = 8104
+gpu_mem = 0.12
+max_model_len = 4096
+
+[models.llama8b]
+path = "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8"   # pre-quantized, ungated (same publisher as llama70)
+port = 8105
+gpu_mem = 0.15
+max_model_len = 4096
+
+# Generator base (proposal: Qwen3-8B) and its stage-1 LoRA. slurm/stage1.sh serves the base with
+# --enable-lora; requests to "gen" go to the same server and select the adapter by name.
+[models.qwen8b]
+path = "Qwen/Qwen3-8B"
+port = 8106
+gpu_mem = 0.50
+max_model_len = 4096
+
+[models.gen]
+path = "outputs/lora/stage1"   # adapter served by the qwen8b server as "gen"
+port = 8106
+
+[models.gen2]
+path = "outputs/lora/stage2"   # stage-2 adapter (slurm/stage2.sh), served by the qwen8b server as "gen2"
+port = 8106
+
+[models.gen3]
+path = "outputs/lora/stage3"   # stage-3 adapter (STAGE=3 slurm/stage2.sh: hindsight + balanced), served as "gen3"
+port = 8106
+
+[models.llama70]
+path = "RedHatAI/Meta-Llama-3.1-70B-Instruct-FP8"   # pre-quantized
+port = 8110
+gpu_mem = 0.90
+max_model_len = 8192
+# Under guided JSON, Llama-70B looped on the whitespace the grammar allows between fields until
+# max_tokens (smoke job 331070: 18/33 solver games unparseable). No free whitespace = no loop.
+# vLLM 0.25 allows it only with an explicit xgrammar or guidance backend (job 331261); guidance
+# covers the widest JSON-schema subset (the solver's 4-item array needs minItems/maxItems).
+vllm_args = '--structured-outputs-config={"backend":"guidance","disable_any_whitespace":true}'
+
+[roles]
+# Three different model families vote on every fit-table cell.
+judges = ["qwen32", "gemma27", "mistral24"]
+# Solver ladder rungs, weakest first (scripts/run_solver.py --models).
+solvers = ["qwen3b", "llama8b", "qwen32"]
+# Adversarial search for hidden groups. Gemma, not Qwen: the proposer's long outputs
+# filled qwen32's KV cache (it has the least, at 32 GB of weights) while gemma27 idled.
+proposer = "gemma27"

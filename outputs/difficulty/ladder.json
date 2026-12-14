@@ -1,0 +1,15 @@
+{
+  "rungs": [
+    [
+      "qwen3b",
+      "llama8b"
+    ],
+    [
+      "qwen32"
+    ],
+    [
+      "llama70"
+    ]
+  ],
+  "min_share": 0.5
+}

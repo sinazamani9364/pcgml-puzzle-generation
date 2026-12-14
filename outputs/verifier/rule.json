@@ -1,0 +1,8 @@
+{
+  "own_min": 3,
+  "extra": [
+    "llama70"
+  ],
+  "fair_min": null,
+  "fair_models": []
+}

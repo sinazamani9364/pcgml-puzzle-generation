@@ -1,0 +1,79 @@
+{
+  "n_test_groups": 327,
+  "test_found_rate": 0.6085626911314985,
+  "measures": {
+    "logistic_all": {
+      "test_auc": 0.5838175251256281,
+      "test_auc_ci95": [
+        0.5200577768634694,
+        0.6418007091715386
+      ],
+      "note": "PoC difficulty model (outputs/difficulty/model.json)"
+    },
+    "solve_rate": {
+      "test_auc": 0.5780268530150753,
+      "test_auc_ci95": [
+        0.5232506854467689,
+        0.6319259009730025
+      ],
+      "note": "share of 9 solver plays that guessed the group"
+    },
+    "ladder_tier": {
+      "test_auc": 0.5749057788944724,
+      "test_auc_ci95": [
+        0.5206271813971133,
+        0.6291727697595438
+      ],
+      "note": "first rung that guesses the group"
+    },
+    "forest_all": {
+      "test_auc": 0.5760050251256281,
+      "test_auc_ci95": [
+        0.5113557344102281,
+        0.6365907658047688
+      ],
+      "val_auc": 0.6181368136813681,
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "features": 23
+    },
+    "forest_solver": {
+      "test_auc": 0.6016606469849246,
+      "test_auc_ci95": [
+        0.5361464264703981,
+        0.6665171802915252
+      ],
+      "val_auc": 0.6009225922592258,
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "features": 6
+    }
+  },
+  "ocw_by_ladder_tier": {
+    "T1": {
+      "groups": 123,
+      "share": 0.05832147937411095,
+      "human_found_rate": 0.7479674796747967
+    },
+    "T2": {
+      "groups": 302,
+      "share": 0.14319582740635373,
+      "human_found_rate": 0.7615894039735099
+    },
+    "T3": {
+      "groups": 265,
+      "share": 0.12565196775723092,
+      "human_found_rate": 0.7547169811320755
+    },
+    "T4": {
+      "groups": 1419,
+      "share": 0.6728307254623044,
+      "human_found_rate": 0.6159267089499648
+    }
+  },
+  "ladder_tier_vs_human_solve_order": {
+    "spearman_rho": 0.1546163994996401,
+    "p": 9.377842330527564e-13,
+    "groups": 2109
+  }
+}

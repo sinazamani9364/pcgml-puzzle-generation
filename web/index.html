@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wall Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Wall Explorer</div>
+    <nav class="tabs" id="source-tabs" aria-label="Dataset"></nav>
+    <nav class="tabs" id="view-tabs" aria-label="View">
+      <button data-view="walls" class="active">Walls</button>
+      <button data-view="stats">Stats</button>
+    </nav>
+  </header>
+
+  <main id="walls-view" class="walls-view">
+    <aside class="sidebar">
+      <input id="search" type="search" placeholder="Search words or connections…" autocomplete="off">
+      <div class="filters">
+        <label>Split
+          <select id="f-split">
+            <option value="">All</option>
+            <option value="train">train</option>
+            <option value="validation">validation</option>
+            <option value="test">test</option>
+          </select>
+        </label>
+        <label>Season <select id="f-season"><option value="">All</option></select></label>
+        <label>Found
+          <select id="f-found">
+            <option value="">Any</option>
+            <option value="0">0 groups</option>
+            <option value="1">1 group</option>
+            <option value="2">2 groups</option>
+            <option value="4">all 4</option>
+          </select>
+        </label>
+        <label id="verdict-filter" hidden>Verifier
+          <select id="f-verdict">
+            <option value="">Any</option>
+            <option value="pass">pass</option>
+            <option value="fail">fail (any)</option>
+            <option value="intended_fails">intended fails</option>
+            <option value="ambiguous">ambiguous</option>
+            <option value="ambiguous_hidden">ambiguous (hidden)</option>
+            <option value="none">not in run</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="f-issues"> Issues only</label>
+      </div>
+      <div class="count" id="count"></div>
+      <ol class="wall-list" id="wall-list"></ol>
+    </aside>
+
+    <section class="detail" id="detail">
+      <div class="empty">Loading…</div>
+    </section>
+  </main>
+
+  <main id="stats-view" class="stats-view" hidden></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=gen1"></script>
+</body>
+</html>

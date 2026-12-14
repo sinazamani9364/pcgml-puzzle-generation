@@ -1,0 +1,42 @@
+# Cluster environment (Python 3.11). Local dev only needs the non-GPU half.
+#
+# On the Alliance-style cluster, do NOT `pip install -r` this file directly:
+# the newest openai needs jiter>=0.16, which has no wheel in the cluster
+# wheelhouse, and building it needs Rust. Install wheelhouse-only first:
+#   pip install --no-index --upgrade pip
+#   pip install --no-index vllm openai numpy pytest
+#   pip install nltk wordfreq pronouncing
+# Run it inside tmux; the install is long enough for SSH to drop.
+
+# --- model serving (cluster) ---
+vllm>=0.9.0
+
+# --- orchestration / clients ---
+openai>=1.0.0
+
+# --- lexical resources (verifier, difficulty features) ---
+nltk            # WordNet: run scripts/setup_lexical.sh once (login node has internet)
+wordfreq
+pronouncing     # CMU Pronouncing Dictionary
+
+# --- analysis / tests ---
+numpy
+pytest
+
+# --- generator fine-tuning (cluster; scripts/train_lora.py). transformers comes with vllm. ---
+peft
+accelerate
+
+# --- difficulty model (local; scripts/train_difficulty.py) ---
+scikit-learn
+scipy
+sentence-transformers   # MPNet embeddings (pulls in torch)
+
+# Seen missing on Alliance-style wheelhouses (listed explicitly):
+packaging
+typing-extensions>=4.9.0
+sympy
+psutil
+pillow
+pyzmq>=25.0.0
+# opencv: `module load gcc opencv/<version>` before activating the venv

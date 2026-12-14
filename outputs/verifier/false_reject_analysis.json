@@ -1,0 +1,219 @@
+{
+  "rule": "own>=3 of 4 (+llama70)",
+  "walls": 183,
+  "rejected": 61,
+  "reasons": {
+    "ok": 122,
+    "ambiguous": 7,
+    "intended_fails": 48,
+    "ambiguous_hidden": 6
+  },
+  "kinds": {
+    "meaning / knowledge": {
+      "groups": 575,
+      "fail_rate": 0.06260869565217392,
+      "share_of_failing_groups": 0.6792452830188679,
+      "examples": [
+        {
+          "connection": "Models of luxury car",
+          "words": [
+            "Phantom",
+            "Interceptor",
+            "Dignity",
+            "Equus"
+          ],
+          "rejected_words": [
+            "Dignity"
+          ]
+        },
+        {
+          "connection": "Plays by Samuel Beckett",
+          "words": [
+            "Endgame",
+            "Footfalls",
+            "Rockerby",
+            "Happy Days"
+          ],
+          "rejected_words": [
+            "Rockerby"
+          ]
+        },
+        {
+          "connection": "Battles in which monarchs were killed",
+          "words": [
+            "Clontarf",
+            "Bosworth",
+            "Crécy",
+            "Flodden"
+          ],
+          "rejected_words": [
+            "Crécy"
+          ]
+        },
+        {
+          "connection": "100m world record holders",
+          "words": [
+            "Powell",
+            "Lewis",
+            "Greene",
+            "Bailey"
+          ],
+          "rejected_words": [
+            "Greene"
+          ]
+        },
+        {
+          "connection": "Horses ridden by Elizabeth II",
+          "words": [
+            "Burmese",
+            "Sanction",
+            "Winston",
+            "Peggy"
+          ],
+          "rejected_words": [
+            "Sanction"
+          ]
+        },
+        {
+          "connection": "First halves of comedy duos",
+          "words": [
+            "Hinge",
+            "Hale",
+            "Cannon",
+            "French"
+          ],
+          "rejected_words": [
+            "Hinge"
+          ]
+        }
+      ]
+    },
+    "blank / compound": {
+      "groups": 101,
+      "fail_rate": 0.0297029702970297,
+      "share_of_failing_groups": 0.05660377358490566,
+      "examples": [
+        {
+          "connection": "Z-___",
+          "words": [
+            "Buffer",
+            "Bed",
+            "Axis",
+            "Cars"
+          ],
+          "rejected_words": [
+            "Cars"
+          ]
+        },
+        {
+          "connection": "___ shelter",
+          "words": [
+            "Tax",
+            "Morrison",
+            "Animal",
+            "Bus"
+          ],
+          "rejected_words": [
+            "Morrison"
+          ]
+        },
+        {
+          "connection": "Magic ___",
+          "words": [
+            "Carpet",
+            "Roundabout",
+            "8 Ball",
+            "Lantern"
+          ],
+          "rejected_words": [
+            "Roundabout"
+          ]
+        }
+      ]
+    },
+    "wordplay": {
+      "groups": 56,
+      "fail_rate": 0.25,
+      "share_of_failing_groups": 0.2641509433962264,
+      "examples": [
+        {
+          "connection": "Start with mammals",
+          "words": [
+            "Category",
+            "Pigment",
+            "Bates",
+            "Molesley"
+          ],
+          "rejected_words": [
+            "Pigment",
+            "Molesley",
+            "Bates",
+            "Category"
+          ]
+        },
+        {
+          "connection": "Anagrams of vegetables",
+          "words": [
+            "Oak chip",
+            "Lake",
+            "Keel",
+            "May"
+          ],
+          "rejected_words": [
+            "Oak chip"
+          ]
+        },
+        {
+          "connection": "Homophones of birds",
+          "words": [
+            "Albert Ross",
+            "Petrol",
+            "Rennes",
+            "Miner"
+          ],
+          "rejected_words": [
+            "Albert Ross"
+          ]
+        },
+        {
+          "connection": "Start with islands",
+          "words": [
+            "Sarkozy",
+            "Barracuda",
+            "Mullet",
+            "Achilles"
+          ],
+          "rejected_words": [
+            "Sarkozy"
+          ]
+        },
+        {
+          "connection": "Start with words for \"young person\"",
+          "words": [
+            "Kidderminster",
+            "Babylonian",
+            "Childermas",
+            "Totemic"
+          ],
+          "rejected_words": [
+            "Totemic",
+            "Kidderminster",
+            "Babylonian"
+          ]
+        },
+        {
+          "connection": "End in girls names",
+          "words": [
+            "Chamber",
+            "Chalice",
+            "Retina",
+            "Senora"
+          ],
+          "rejected_words": [
+            "Chamber"
+          ]
+        }
+      ]
+    }
+  }
+}

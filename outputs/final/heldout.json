@@ -1,0 +1,265 @@
+{
+  "held_out_solvers": [
+    "gemma27",
+    "mistral24"
+  ],
+  "plays": [
+    0,
+    1,
+    2
+  ],
+  "rows": [
+    {
+      "label": "stage 2, 1 sample",
+      "boards": "final_gen2_first",
+      "puzzles": 68,
+      "rho": 0.1530496336865071,
+      "solve_rate_by_requested": {
+        "T1": 0.6947791164658634,
+        "T2": 0.6587301587301587,
+        "T3": 0.6063218390804598,
+        "T4": 0.5490196078431373
+      },
+      "rho_ci95": [
+        0.042341217938647736,
+        0.2623997360621807
+      ]
+    },
+    {
+      "label": "stage 2, best of K",
+      "boards": "final_gen2_selected",
+      "puzzles": 97,
+      "rho": 0.3082205715281183,
+      "solve_rate_by_requested": {
+        "T1": 0.7521367521367521,
+        "T2": 0.6976744186046511,
+        "T3": 0.5648148148148149,
+        "T4": 0.4385964912280701
+      },
+      "rho_ci95": [
+        0.2199429122642029,
+        0.38863334997797727
+      ]
+    },
+    {
+      "label": "stage 2, composed",
+      "boards": "final_gen2_comp_selected",
+      "puzzles": 93,
+      "rho": 0.6093403186222797,
+      "solve_rate_by_requested": {
+        "T1": 0.8863636363636364,
+        "T2": 0.7083333333333333,
+        "T3": 0.45318352059925093,
+        "T4": 0.31086142322097365
+      },
+      "rho_ci95": [
+        0.5420406882518167,
+        0.6709144347239804
+      ]
+    },
+    {
+      "label": "stage 3, 1 sample",
+      "boards": "final3_gen3_first",
+      "puzzles": 76,
+      "rho": 0.1791348319728799,
+      "solve_rate_by_requested": {
+        "T1": 0.75,
+        "T2": 0.6956521739130435,
+        "T3": 0.6278538812785388,
+        "T4": 0.5698924731182795
+      },
+      "rho_ci95": [
+        0.07305067303657106,
+        0.28392451178791117
+      ]
+    },
+    {
+      "label": "stage 3, best of K",
+      "boards": "final3_gen3_selected",
+      "puzzles": 100,
+      "rho": 0.4727748716015686,
+      "solve_rate_by_requested": {
+        "T1": 0.8879551820728291,
+        "T2": 0.7277777777777779,
+        "T3": 0.5894736842105263,
+        "T4": 0.42361111111111105
+      },
+      "rho_ci95": [
+        0.39802348268190124,
+        0.5449105340729212
+      ]
+    },
+    {
+      "label": "stage 3, composed",
+      "boards": "final3_gen3_comp_selected",
+      "puzzles": 86,
+      "rho": 0.5641272307632218,
+      "solve_rate_by_requested": {
+        "T1": 0.8475177304964538,
+        "T2": 0.6406926406926408,
+        "T3": 0.4899598393574297,
+        "T4": 0.2777777777777778
+      },
+      "rho_ci95": [
+        0.47736209702568255,
+        0.6471416268615884
+      ]
+    },
+    {
+      "label": "stage 2, best of K, weighted",
+      "boards": "final_gen2_selected_w",
+      "puzzles": 98,
+      "rho": 0.34173556596804644,
+      "solve_rate_by_requested": {
+        "T1": 0.7606837606837606,
+        "T2": 0.678030303030303,
+        "T3": 0.5634057971014492,
+        "T4": 0.40877192982456145
+      },
+      "rho_ci95": [
+        0.2624299410665818,
+        0.42721078134587065
+      ]
+    },
+    {
+      "label": "stage 2, composed, weighted",
+      "boards": "final_gen2_comp_selected_w",
+      "puzzles": 99,
+      "rho": 0.6175406712097062,
+      "solve_rate_by_requested": {
+        "T1": 0.888888888888889,
+        "T2": 0.6925925925925926,
+        "T3": 0.43439716312056753,
+        "T4": 0.30000000000000004
+      },
+      "rho_ci95": [
+        0.5513022147998179,
+        0.6809588612638456
+      ]
+    },
+    {
+      "label": "stage 3, best of K, weighted",
+      "boards": "final3_gen3_selected_w",
+      "puzzles": 100,
+      "rho": 0.510298408634352,
+      "solve_rate_by_requested": {
+        "T1": 0.8851540616246498,
+        "T2": 0.7240740740740741,
+        "T3": 0.5912280701754384,
+        "T4": 0.36979166666666663
+      },
+      "rho_ci95": [
+        0.4434615428913909,
+        0.5745785120079148
+      ]
+    },
+    {
+      "label": "stage 3, composed, weighted",
+      "boards": "final3_gen3_comp_selected_w",
+      "puzzles": 87,
+      "rho": 0.548387846796491,
+      "solve_rate_by_requested": {
+        "T1": 0.8489583333333333,
+        "T2": 0.6428571428571428,
+        "T3": 0.488235294117647,
+        "T4": 0.3018518518518519
+      },
+      "rho_ci95": [
+        0.45919845512935575,
+        0.6302805115259362
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "label": "stage 2, best of K",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 68,
+      "drho": 0.17029296083691065,
+      "ci95": [
+        0.057534746577231684,
+        0.2827811214533401
+      ]
+    },
+    {
+      "label": "stage 2, composed",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 64,
+      "drho": 0.47004397216407134,
+      "ci95": [
+        0.34318924131216566,
+        0.5892061273862435
+      ]
+    },
+    {
+      "label": "stage 3, 1 sample",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 47,
+      "drho": 0.05579300116111373,
+      "ci95": [
+        -0.12431132426824544,
+        0.25090930541209416
+      ]
+    },
+    {
+      "label": "stage 3, best of K",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 68,
+      "drho": 0.3369493047543471,
+      "ci95": [
+        0.1757377469478995,
+        0.4931212574564191
+      ]
+    },
+    {
+      "label": "stage 3, composed",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 57,
+      "drho": 0.4182314106991235,
+      "ci95": [
+        0.2509386668099693,
+        0.5768618644896871
+      ]
+    },
+    {
+      "label": "stage 2, best of K, weighted",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 68,
+      "drho": 0.21491329617798965,
+      "ci95": [
+        0.0946660906307409,
+        0.33341465711419066
+      ]
+    },
+    {
+      "label": "stage 2, composed, weighted",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 67,
+      "drho": 0.4986098238415951,
+      "ci95": [
+        0.36978392088646883,
+        0.6151952975927617
+      ]
+    },
+    {
+      "label": "stage 3, best of K, weighted",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 68,
+      "drho": 0.3746027213793825,
+      "ci95": [
+        0.22692490137731405,
+        0.5222293970719077
+      ]
+    },
+    {
+      "label": "stage 3, composed, weighted",
+      "vs": "stage 2, 1 sample",
+      "common_requests": 58,
+      "drho": 0.42043529174085087,
+      "ci95": [
+        0.25800566728845614,
+        0.5817494193485394
+      ]
+    }
+  ]
+}

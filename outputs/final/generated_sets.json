@@ -1,0 +1,242 @@
+{
+  "final_gen2": {
+    "label": "Gen: stage 2, all candidates",
+    "boards": 340,
+    "requests": 100,
+    "groups": 1360,
+    "distinct_words": 3631,
+    "boards_with_near_copy": 81,
+    "requested_tier_share": {
+      "T1": 0.30367647058823527,
+      "T2": 0.2235294117647059,
+      "T3": 0.23970588235294119,
+      "T4": 0.23308823529411765
+    },
+    "measured_tier_share": {
+      "T1": 0.4514705882352941,
+      "T2": 0.19338235294117648,
+      "T3": 0.06985294117647059,
+      "T4": 0.2852941176470588
+    },
+    "herrings_requested": {
+      "high": 131,
+      "low": 109,
+      "none": 100
+    },
+    "graded_on_plays": [
+      0,
+      1,
+      2
+    ]
+  },
+  "final_gen2_first": {
+    "label": "Gen: stage 2, one sample",
+    "boards": 68,
+    "requests": 68,
+    "groups": 272,
+    "distinct_words": 951,
+    "boards_with_near_copy": 19,
+    "requested_tier_share": {
+      "T1": 0.30514705882352944,
+      "T2": 0.23161764705882354,
+      "T3": 0.21323529411764705,
+      "T4": 0.25
+    },
+    "measured_tier_share": {
+      "T1": 0.5404411764705882,
+      "T2": 0.21323529411764705,
+      "T3": 0.025735294117647058,
+      "T4": 0.22058823529411764
+    },
+    "herrings_requested": {
+      "high": 27,
+      "low": 21,
+      "none": 20
+    },
+    "graded_on_plays": [
+      0,
+      1,
+      2
+    ]
+  },
+  "final_gen2_selected": {
+    "label": "Gen: stage 2, best of K",
+    "boards": 97,
+    "requests": 97,
+    "groups": 388,
+    "distinct_words": 1298,
+    "boards_with_near_copy": 23,
+    "requested_tier_share": {
+      "T1": 0.3020833333333333,
+      "T2": 0.22395833333333334,
+      "T3": 0.234375,
+      "T4": 0.23958333333333334
+    },
+    "measured_tier_share": {
+      "T1": 0.5234375,
+      "T2": 0.19791666666666666,
+      "T3": 0.046875,
+      "T4": 0.23177083333333334
+    },
+    "herrings_requested": {
+      "high": 38,
+      "low": 30,
+      "none": 29
+    },
+    "graded_on_plays": [
+      3,
+      4,
+      5
+    ]
+  },
+  "final_gen2_comp_selected": {
+    "label": "Gen: stage 2, composed",
+    "boards": 93,
+    "requests": 93,
+    "groups": 372,
+    "distinct_words": 1241,
+    "boards_with_near_copy": 23,
+    "requested_tier_share": {
+      "T1": 0.2956989247311828,
+      "T2": 0.22580645161290322,
+      "T3": 0.239247311827957,
+      "T4": 0.239247311827957
+    },
+    "measured_tier_share": {
+      "T1": 0.4731182795698925,
+      "T2": 0.22043010752688172,
+      "T3": 0.08333333333333333,
+      "T4": 0.22311827956989247
+    },
+    "herrings_requested": {
+      "high": 37,
+      "low": 29,
+      "none": 27
+    },
+    "graded_on_plays": [
+      0,
+      1,
+      2
+    ]
+  },
+  "final_gen2_comp_selected_w": {
+    "label": "Gen: stage 2, composed (weighted verifier)",
+    "boards": 99,
+    "requests": 99,
+    "groups": 396,
+    "distinct_words": 1307,
+    "boards_with_near_copy": 25,
+    "requested_tier_share": {
+      "T1": 0.29545454545454547,
+      "T2": 0.22727272727272727,
+      "T3": 0.23737373737373738,
+      "T4": 0.2398989898989899
+    },
+    "measured_tier_share": {
+      "T1": 0.46464646464646464,
+      "T2": 0.22474747474747475,
+      "T3": 0.07575757575757576,
+      "T4": 0.23484848484848486
+    },
+    "herrings_requested": {
+      "high": 38,
+      "low": 32,
+      "none": 29
+    },
+    "graded_on_plays": [
+      0,
+      1,
+      2
+    ]
+  },
+  "final3_gen3": {
+    "label": "Gen: stage 3, all candidates",
+    "boards": 398,
+    "requests": 100,
+    "groups": 1592,
+    "distinct_words": 3099,
+    "boards_with_near_copy": 294,
+    "requested_tier_share": {
+      "T1": 0.2971105527638191,
+      "T2": 0.2242462311557789,
+      "T3": 0.23869346733668342,
+      "T4": 0.2399497487437186
+    },
+    "measured_tier_share": {
+      "T1": 0.5810301507537688,
+      "T2": 0.17148241206030151,
+      "T3": 0.05025125628140704,
+      "T4": 0.1972361809045226
+    },
+    "herrings_requested": {
+      "high": 154,
+      "low": 128,
+      "none": 116
+    },
+    "graded_on_plays": [
+      0,
+      1,
+      2
+    ]
+  },
+  "final3_gen3_selected": {
+    "label": "Gen: stage 3, best of K",
+    "boards": 100,
+    "requests": 100,
+    "groups": 400,
+    "distinct_words": 1006,
+    "boards_with_near_copy": 75,
+    "requested_tier_share": {
+      "T1": 0.2975,
+      "T2": 0.225,
+      "T3": 0.2375,
+      "T4": 0.24
+    },
+    "measured_tier_share": {
+      "T1": 0.625,
+      "T2": 0.13,
+      "T3": 0.055,
+      "T4": 0.19
+    },
+    "herrings_requested": {
+      "high": 39,
+      "low": 32,
+      "none": 29
+    },
+    "graded_on_plays": [
+      3,
+      4,
+      5
+    ]
+  },
+  "final3_gen3_comp_selected": {
+    "label": "Gen: stage 3, composed",
+    "boards": 86,
+    "requests": 86,
+    "groups": 344,
+    "distinct_words": 1169,
+    "boards_with_near_copy": 0,
+    "requested_tier_share": {
+      "T1": 0.27647058823529413,
+      "T2": 0.22647058823529412,
+      "T3": 0.2411764705882353,
+      "T4": 0.25588235294117645
+    },
+    "measured_tier_share": {
+      "T1": 0.4647058823529412,
+      "T2": 0.22058823529411764,
+      "T3": 0.058823529411764705,
+      "T4": 0.25588235294117645
+    },
+    "herrings_requested": {
+      "high": 35,
+      "low": 30,
+      "none": 21
+    },
+    "graded_on_plays": [
+      0,
+      1,
+      2
+    ]
+  }
+}

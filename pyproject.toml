@@ -1,0 +1,12 @@
+[project]
+name = "conngen"
+version = "0.1.0"
+description = "Verified, difficulty-steered generation of word-grouping puzzles (PCGML course project)"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
